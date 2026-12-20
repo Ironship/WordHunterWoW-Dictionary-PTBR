@@ -3,7 +3,7 @@
 ## Notes: Optional Portuguese-English quest dictionary. Requires WordHunterWoW 1.22.6 or newer, which loads it when this language is chosen.
 ## IconTexture: Interface\AddOns\WordHunterWoW-Dictionary-PTBR\icon
 ## Author: Ironship
-## Version: 1.5.1
+## Version: 1.5.2
 ## Dependencies: WordHunterWoW
 ## LoadOnDemand: 1
 
@@ -303,3 +303,84 @@ QuestData/References/mop/ptBR_052.lua
 QuestData/References/mop/ptBR_053.lua
 QuestData/References/mop/ptBR_054.lua
 QuestData/References/mop/ptBR_055.lua
+QuestData/References/wrath/ptBR_000.lua
+QuestData/References/wrath/ptBR_001.lua
+QuestData/References/wrath/ptBR_002.lua
+QuestData/References/wrath/ptBR_003.lua
+QuestData/References/wrath/ptBR_004.lua
+QuestData/References/wrath/ptBR_005.lua
+QuestData/References/wrath/ptBR_006.lua
+QuestData/References/wrath/ptBR_007.lua
+QuestData/References/wrath/ptBR_008.lua
+QuestData/References/wrath/ptBR_009.lua
+QuestData/References/wrath/ptBR_010.lua
+QuestData/References/wrath/ptBR_011.lua
+QuestData/References/wrath/ptBR_012.lua
+QuestData/References/wrath/ptBR_013.lua
+QuestData/References/wrath/ptBR_014.lua
+QuestData/References/wrath/ptBR_015.lua
+QuestData/References/wrath/ptBR_016.lua
+QuestData/References/wrath/ptBR_017.lua
+QuestData/References/wrath/ptBR_018.lua
+QuestData/References/wrath/ptBR_019.lua
+QuestData/References/wrath/ptBR_020.lua
+QuestData/References/wrath/ptBR_021.lua
+QuestData/References/wrath/ptBR_022.lua
+QuestData/References/wrath/ptBR_023.lua
+QuestData/References/wrath/ptBR_024.lua
+QuestData/References/wrath/ptBR_025.lua
+QuestData/References/wrath/ptBR_026.lua
+QuestData/References/wrath/ptBR_027.lua
+QuestData/References/wrath/ptBR_028.lua
+QuestData/References/wrath/ptBR_029.lua
+QuestData/References/wrath/ptBR_030.lua
+QuestData/References/wrath/ptBR_031.lua
+QuestData/References/wrath/ptBR_032.lua
+QuestData/References/wrath/ptBR_033.lua
+QuestData/References/wrath/ptBR_034.lua
+QuestData/References/cata/ptBR_000.lua
+QuestData/References/cata/ptBR_001.lua
+QuestData/References/cata/ptBR_002.lua
+QuestData/References/cata/ptBR_003.lua
+QuestData/References/cata/ptBR_004.lua
+QuestData/References/cata/ptBR_005.lua
+QuestData/References/cata/ptBR_006.lua
+QuestData/References/cata/ptBR_007.lua
+QuestData/References/cata/ptBR_008.lua
+QuestData/References/cata/ptBR_009.lua
+QuestData/References/cata/ptBR_010.lua
+QuestData/References/cata/ptBR_011.lua
+QuestData/References/cata/ptBR_012.lua
+QuestData/References/cata/ptBR_013.lua
+QuestData/References/cata/ptBR_014.lua
+QuestData/References/cata/ptBR_015.lua
+QuestData/References/cata/ptBR_016.lua
+QuestData/References/cata/ptBR_017.lua
+QuestData/References/cata/ptBR_018.lua
+QuestData/References/cata/ptBR_019.lua
+QuestData/References/cata/ptBR_020.lua
+QuestData/References/cata/ptBR_021.lua
+QuestData/References/cata/ptBR_022.lua
+QuestData/References/cata/ptBR_023.lua
+QuestData/References/cata/ptBR_024.lua
+QuestData/References/cata/ptBR_025.lua
+QuestData/References/cata/ptBR_026.lua
+QuestData/References/cata/ptBR_027.lua
+QuestData/References/cata/ptBR_028.lua
+QuestData/References/cata/ptBR_029.lua
+QuestData/References/cata/ptBR_030.lua
+QuestData/References/cata/ptBR_031.lua
+QuestData/References/cata/ptBR_032.lua
+QuestData/References/cata/ptBR_033.lua
+QuestData/References/cata/ptBR_034.lua
+QuestData/References/cata/ptBR_035.lua
+QuestData/References/cata/ptBR_036.lua
+QuestData/References/cata/ptBR_037.lua
+QuestData/References/cata/ptBR_038.lua
+QuestData/References/cata/ptBR_039.lua
+QuestData/References/cata/ptBR_040.lua
+QuestData/References/cata/ptBR_041.lua
+QuestData/References/cata/ptBR_042.lua
+QuestData/References/cata/ptBR_043.lua
+QuestData/References/cata/ptBR_044.lua
+QuestData/References/cata/ptBR_045.lua

@@ -11,10 +11,10 @@ Reference libraries in this pack:
 - `multilanguage-tbc`: 6564 records from https://github.com/rubenzantingh/MultiLanguage@fe999319f2c9c4c3cdd1bc60c8ae711c079b175f `Database/Quests/ptBR.lua` (27 Lua chunks)
 - `multilanguage-retail`: 42352 records from https://github.com/rubenzantingh/MultiLanguage-pt@52fda61225db1b2344608ac656473837a1d1e064 `Database/Quests/quests.lua` (170 Lua chunks)
 - `multilanguage-mop-classic`: 13817 records from https://github.com/rubenzantingh/MultiLanguage-pt@ae341efb9eff332d7a3a7e94ffac12d44f1773d0 `Database/Quests/quests.lua` (56 Lua chunks)
+- `multilanguage-wrath`: 8735 records from https://github.com/rubenzantingh/MultiLanguage-pt@61b73503946c4a79234214d62e3ad5c0648155a2 `Database/quests.lua` (35 Lua chunks)
+- `multilanguage-cata`: 11413 records from https://github.com/rubenzantingh/MultiLanguage-pt@0f70c3433573d04cacee6977f6374eba0d45edf9 `Database/Quests/quests.lua` (46 Lua chunks)
 
-Wrath and Cataclysm reference libraries are not included yet (no verified
-snapshots were bundled in this pass); the Retail library covers those quest IDs
-with their current text. Objective text is `sourceObjective` (unverified source
+Objective text is `sourceObjective` (unverified source
 field) unless the bundled Classic corpus corroborates the exact text.
 
 Chunks are flavor/version guarded (Retail library only on Retail clients, TBC

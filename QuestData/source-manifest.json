@@ -1320,6 +1320,609 @@
     "References/mop/ptBR_054.lua",
     "References/mop/ptBR_055.lua"
    ]
+  },
+  "multilanguage-wrath": {
+   "repository": "https://github.com/rubenzantingh/MultiLanguage-pt",
+   "revision": "61b73503946c4a79234214d62e3ad5c0648155a2",
+   "path": "Database/quests.lua",
+   "sha256": "bfea9adf6d1407be6e9fa959fadaeef827d66eaf954aa21dbadab56ed95301c1",
+   "records": 8735,
+   "excludedCount": 625,
+   "excludedSample": [
+    {
+     "id": 15,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 15,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 16,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 18,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 21,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 33,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 33,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 78,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 96,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 100,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 118,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 119,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 140,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 178,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 204,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 220,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 233,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 234,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 244,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 248,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 254,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 286,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 292,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 306,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 308,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 316,
+     "reason": "developer/test/unused title"
+    },
+    {
+     "id": 321,
+     "field": "completion",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 349,
+     "field": "description",
+     "reason": "developer/test marker"
+    },
+    {
+     "id": 349,
+     "field": "objectives",
+     "reason": "developer/test marker"
+    },
+    {
+     "id": 380,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 410,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 508,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 539,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 545,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 550,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 550,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 551,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 555,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 555,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 593,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 602,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 602,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 619,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 632,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 634,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 654,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 657,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 661,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 663,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 668,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    }
+   ],
+   "files": [
+    "References/wrath/ptBR_000.lua",
+    "References/wrath/ptBR_001.lua",
+    "References/wrath/ptBR_002.lua",
+    "References/wrath/ptBR_003.lua",
+    "References/wrath/ptBR_004.lua",
+    "References/wrath/ptBR_005.lua",
+    "References/wrath/ptBR_006.lua",
+    "References/wrath/ptBR_007.lua",
+    "References/wrath/ptBR_008.lua",
+    "References/wrath/ptBR_009.lua",
+    "References/wrath/ptBR_010.lua",
+    "References/wrath/ptBR_011.lua",
+    "References/wrath/ptBR_012.lua",
+    "References/wrath/ptBR_013.lua",
+    "References/wrath/ptBR_014.lua",
+    "References/wrath/ptBR_015.lua",
+    "References/wrath/ptBR_016.lua",
+    "References/wrath/ptBR_017.lua",
+    "References/wrath/ptBR_018.lua",
+    "References/wrath/ptBR_019.lua",
+    "References/wrath/ptBR_020.lua",
+    "References/wrath/ptBR_021.lua",
+    "References/wrath/ptBR_022.lua",
+    "References/wrath/ptBR_023.lua",
+    "References/wrath/ptBR_024.lua",
+    "References/wrath/ptBR_025.lua",
+    "References/wrath/ptBR_026.lua",
+    "References/wrath/ptBR_027.lua",
+    "References/wrath/ptBR_028.lua",
+    "References/wrath/ptBR_029.lua",
+    "References/wrath/ptBR_030.lua",
+    "References/wrath/ptBR_031.lua",
+    "References/wrath/ptBR_032.lua",
+    "References/wrath/ptBR_033.lua",
+    "References/wrath/ptBR_034.lua"
+   ]
+  },
+  "multilanguage-cata": {
+   "repository": "https://github.com/rubenzantingh/MultiLanguage-pt",
+   "revision": "0f70c3433573d04cacee6977f6374eba0d45edf9",
+   "path": "Database/Quests/quests.lua",
+   "sha256": "4821dc57af8e2cd17d8aaaec7b27ca066fde046b01f9f71786664883409c16f8",
+   "records": 11413,
+   "excludedCount": 760,
+   "excludedSample": [
+    {
+     "id": 15,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 15,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 16,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 18,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 21,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 33,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 33,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 78,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 96,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 100,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 118,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 119,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 140,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 178,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 183,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 204,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 220,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 224,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 224,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 233,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 234,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 244,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 248,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 254,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 255,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 255,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 267,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 286,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 292,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 297,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 297,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 306,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 307,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 307,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 308,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 316,
+     "reason": "developer/test/unused title"
+    },
+    {
+     "id": 321,
+     "field": "completion",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 349,
+     "field": "description",
+     "reason": "developer/test marker"
+    },
+    {
+     "id": 349,
+     "field": "objectives",
+     "reason": "developer/test marker"
+    },
+    {
+     "id": 356,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 356,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 363,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 364,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 364,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 376,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 380,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 387,
+     "field": "objectives",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 399,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    },
+    {
+     "id": 410,
+     "field": "objective",
+     "reason": "duplicates displayed progress"
+    },
+    {
+     "id": 416,
+     "field": "description",
+     "reason": "field identical to English; not certified ptBR"
+    }
+   ],
+   "files": [
+    "References/cata/ptBR_000.lua",
+    "References/cata/ptBR_001.lua",
+    "References/cata/ptBR_002.lua",
+    "References/cata/ptBR_003.lua",
+    "References/cata/ptBR_004.lua",
+    "References/cata/ptBR_005.lua",
+    "References/cata/ptBR_006.lua",
+    "References/cata/ptBR_007.lua",
+    "References/cata/ptBR_008.lua",
+    "References/cata/ptBR_009.lua",
+    "References/cata/ptBR_010.lua",
+    "References/cata/ptBR_011.lua",
+    "References/cata/ptBR_012.lua",
+    "References/cata/ptBR_013.lua",
+    "References/cata/ptBR_014.lua",
+    "References/cata/ptBR_015.lua",
+    "References/cata/ptBR_016.lua",
+    "References/cata/ptBR_017.lua",
+    "References/cata/ptBR_018.lua",
+    "References/cata/ptBR_019.lua",
+    "References/cata/ptBR_020.lua",
+    "References/cata/ptBR_021.lua",
+    "References/cata/ptBR_022.lua",
+    "References/cata/ptBR_023.lua",
+    "References/cata/ptBR_024.lua",
+    "References/cata/ptBR_025.lua",
+    "References/cata/ptBR_026.lua",
+    "References/cata/ptBR_027.lua",
+    "References/cata/ptBR_028.lua",
+    "References/cata/ptBR_029.lua",
+    "References/cata/ptBR_030.lua",
+    "References/cata/ptBR_031.lua",
+    "References/cata/ptBR_032.lua",
+    "References/cata/ptBR_033.lua",
+    "References/cata/ptBR_034.lua",
+    "References/cata/ptBR_035.lua",
+    "References/cata/ptBR_036.lua",
+    "References/cata/ptBR_037.lua",
+    "References/cata/ptBR_038.lua",
+    "References/cata/ptBR_039.lua",
+    "References/cata/ptBR_040.lua",
+    "References/cata/ptBR_041.lua",
+    "References/cata/ptBR_042.lua",
+    "References/cata/ptBR_043.lua",
+    "References/cata/ptBR_044.lua",
+    "References/cata/ptBR_045.lua"
+   ]
   }
  },
  "nativeClassic": {
@@ -10110,6 +10713,87 @@
   "References/mop/ptBR_053.lua": "c69b737b080678ac147c269b85744600e8410427ec2c4709217e17a1031ab050",
   "References/mop/ptBR_054.lua": "a7974eed8a8a5784fd6623d90b3aa25cecbda3c9969d8aa0b1c14ddc7282aef0",
   "References/mop/ptBR_055.lua": "5af71ecab2b6ed1cfb9abf6cedc3565d60c1525ecb91caf5378fdb6c7a1e673e",
-  "ReferenceMetadata.lua": "ed073a715b9ac23a1109af9217b621f66af418692b34514cebe23f886a3daeff"
+  "References/wrath/ptBR_000.lua": "174284441c6060f8a14dff687d2139d7498c9be54f2bcb30dee062707e5ded58",
+  "References/wrath/ptBR_001.lua": "0e765e43d37a7134a1b6423b4ada6c1f73e6a424b72ab8e91c8023f862cc8987",
+  "References/wrath/ptBR_002.lua": "cc42d1891c99ff7c532b59199d7f376ebf458b6ea473f3e4fb496d86a488b64d",
+  "References/wrath/ptBR_003.lua": "c5e30fe6bdca749ca484698f7ec103b5f62a0bf61fe924b59244298e1ca3bc83",
+  "References/wrath/ptBR_004.lua": "4e748d748cee2f13783bac37376888db02c3e2c255569d104c9b1ff69904d794",
+  "References/wrath/ptBR_005.lua": "eab84fb56b71019377b3dbb9600e1c6a4b956dd4d7d737b2aee62faaaa521bea",
+  "References/wrath/ptBR_006.lua": "11514b6f4522b9c9522bd93eaf360257e8cc0ab355b6ed03ee7e26a0e70dea3e",
+  "References/wrath/ptBR_007.lua": "5d703d5ce371d468d6cb2c39e8a4c238e34d20bfccdbe0604faa1d63cab440dd",
+  "References/wrath/ptBR_008.lua": "8a41445c137fce82cc73619e5083c0858d86e8b0f7e138aa38d9e6981e641efe",
+  "References/wrath/ptBR_009.lua": "d6783ee5a798178636324d4e5a6189953723f1ae77a5a4158b90b4ffc4c6237e",
+  "References/wrath/ptBR_010.lua": "5737dbc8fe1c39fcc51f1ad24710b89f3c76057d9a759d71e0ae0403929c5eb1",
+  "References/wrath/ptBR_011.lua": "d9c7521b47e18147354c8bafe11a8ef59f48313e5586066a7612e886a4a14591",
+  "References/wrath/ptBR_012.lua": "25c1dac997dbedd9fe2e22eb0ed6b202ddb36a84dc7fffecb20c96b230aa95ce",
+  "References/wrath/ptBR_013.lua": "800ca2b0afebb170373df1234eb229f92a83fa57973e30562b1ac6a74eae49f4",
+  "References/wrath/ptBR_014.lua": "6253a596f130314ee23d60edb71fbf1007ff667174ee2eb255b4b25258843ccf",
+  "References/wrath/ptBR_015.lua": "b629a5e31ca02f7c3d0d2d9751b46dd188f798cad69761ecc1701a68ed2763d4",
+  "References/wrath/ptBR_016.lua": "a0ee39b8ad4be10592c41d8f5c1949b84a6e7ed8a2f0c869ff92ee2a61bd30b3",
+  "References/wrath/ptBR_017.lua": "901918d4837fdcea1742d015a7d2555053cb7090f54a576261cffdddfcd97ad8",
+  "References/wrath/ptBR_018.lua": "24c388df6ed0df74dde1345b33c58a649817c0656ebf267f41f395b0e0b86908",
+  "References/wrath/ptBR_019.lua": "7aa276490b00d87c9f5c0ff5808610f97528deb2a2d9a9f47852bcdb2ba8007d",
+  "References/wrath/ptBR_020.lua": "0bec5cf802cd250cbd438f7035938cb28217c8f889fadd8988cd0c8eb9677a13",
+  "References/wrath/ptBR_021.lua": "4158c271ba0d7b2e5e94e31a15a894be16c2aa2ba7488cbb7d7ddd9f2d5d7b3d",
+  "References/wrath/ptBR_022.lua": "9854429640ec6bbf2ccbffe6db76dd251e0f5a3c3b40d997e832c4b3ac073657",
+  "References/wrath/ptBR_023.lua": "fbb9a0dbd62ab2990e90cda596a706bafb84abb3e0204ee8e18ebccb3fc1c19d",
+  "References/wrath/ptBR_024.lua": "9019e470b1a674aa75eae43ccd816c54cc2c7c5f6d81ea0f2b72335a5e698795",
+  "References/wrath/ptBR_025.lua": "26c28db20f7e8a367e42a8af7d3d6d0aa54ae2b0ebfbb28f78488ff07b49a2cc",
+  "References/wrath/ptBR_026.lua": "555b7622b89b4ac7eda88b53235806de47b7b3e3ad4dd68bda4b21421fb3d34b",
+  "References/wrath/ptBR_027.lua": "4237406122b38bb6ec8e1890389dae0737e72f9e2a56cd668679abf2259f3667",
+  "References/wrath/ptBR_028.lua": "eff3131786651bd68025ef371e7cdab23de9de2cb9814cba80946ffe588db766",
+  "References/wrath/ptBR_029.lua": "ac3933ba2d321dbca5b6f5a0dbbd4116b1edc6c0ef687baf92bda519987a928d",
+  "References/wrath/ptBR_030.lua": "ddb24669c35cad2e6c76d57c196340f9c9cc728050a20acda65e2bbe69c55caa",
+  "References/wrath/ptBR_031.lua": "a2ee4fa4130c415d20feb6034d3ad61cfd43913841b355f20d7a091bae6b96e5",
+  "References/wrath/ptBR_032.lua": "c4f161ecb7fd59c70cecbd76a3e9e0768baa9e18581c05d6c501f19607de21e9",
+  "References/wrath/ptBR_033.lua": "1469aa7ae15dec7bb5f37b83d90344b78387627462ffa6cb9adcc74eab2f8185",
+  "References/wrath/ptBR_034.lua": "b2dfff30eb8c2de0fb2824ebcc0adc9658f8f64e253c92c725963d0356198e1e",
+  "References/cata/ptBR_000.lua": "b0fc5b46502a831b056c3b8d2fa119cc7be4e58d07e8b4d7b35ede006513e27b",
+  "References/cata/ptBR_001.lua": "340b58b00a766c75055d452597d5c7a227a9903d8ed600cc36fb4c2b55fa06b0",
+  "References/cata/ptBR_002.lua": "f0c922ec6c3d1e02772a1444f3fa332414eb742c3212445017373f686002bc60",
+  "References/cata/ptBR_003.lua": "35e3a183f156198ac8032886bfd94f2889cf982857209bef904cfeaeb8418fcb",
+  "References/cata/ptBR_004.lua": "d527fe3d720f98c552f801c548d4bcfcc4c0e7cdfb089be9a3d6c3f79fc11863",
+  "References/cata/ptBR_005.lua": "5bb8d83e0f0da37cbba1a4517a7b8b355f88f8dc7aca2b833ee4c9221beb2483",
+  "References/cata/ptBR_006.lua": "a032172666e7f0a8155cdee983d88c47e4858629affc324d32c9e160f637358e",
+  "References/cata/ptBR_007.lua": "a05795691e4ac62f9b2806a64baf856cecf7ccc93312d350035452562a69f5d6",
+  "References/cata/ptBR_008.lua": "ea265376866855fd3104fe6c4462166a806bd12642520e6f591643f650906baf",
+  "References/cata/ptBR_009.lua": "608cdda589f7768e975a60bb2596f4632cf6eb8993a984bf835be305ccba7cc1",
+  "References/cata/ptBR_010.lua": "7e7ea83cd37c35a7679c053585d59ff405ec1fcce514b84aa0249ac685642c74",
+  "References/cata/ptBR_011.lua": "5cb9adbed26fefa82ec94af8a109ef2087e445bd530dab25eaab147a086789cd",
+  "References/cata/ptBR_012.lua": "cf107c0dd8c2c3a55869741a7676882821a6b38ea65671cabda706833bdad23a",
+  "References/cata/ptBR_013.lua": "0a546c3be1dfa0948f5cbe9ae4ebee4b5fc0653f1fbfe5a8159a8b69cae8dba0",
+  "References/cata/ptBR_014.lua": "dd531619c426cbfb2ffc9328016b395ee42041b87edf5b8777e8889af7903018",
+  "References/cata/ptBR_015.lua": "213037f71a2eb359491637b849430f22e8ea19cd59ae926320d934d504e7445f",
+  "References/cata/ptBR_016.lua": "05d350cb01f014c3d371ac912a2e6fd7fd300c9f8585482ca76347cd39d89b43",
+  "References/cata/ptBR_017.lua": "da91ca78e664327546a855fbebfb45569d773c9de0e43b34c45bb9fbe3d2e690",
+  "References/cata/ptBR_018.lua": "ea7305f5d00c3edf37dce27c46886f9acc17615728704f81f8ef8b88f7d55970",
+  "References/cata/ptBR_019.lua": "5e1264b03707632e06cb5b115da3a20f8bb8a55d80cf730ebc79fc2c58b0751b",
+  "References/cata/ptBR_020.lua": "680564e6df39a4c89d0869c3908b22359fee1cba576d652d08f1b1f753a985ae",
+  "References/cata/ptBR_021.lua": "10634f1b269f0a22a1fb8c3b03396a30c8ed02e61c7562a98387a4f512f9bebb",
+  "References/cata/ptBR_022.lua": "be839f47c98c547e7a9c21bc55394902bd345d261d99ce301ae2b7f3ccce54ca",
+  "References/cata/ptBR_023.lua": "0c4c0c5e06dbef336139f658754febad2fb8ecd080a2f39b9fb518cfe696f40b",
+  "References/cata/ptBR_024.lua": "8bd5972c5f12cedcbfd418a5e3f6155dce1a67ae992e4cd6e98567285622d6a2",
+  "References/cata/ptBR_025.lua": "04488566c100a50d5b4daf0bd1454b9d674979e3ddb333e9b427405381db2538",
+  "References/cata/ptBR_026.lua": "840c7a69a4db5f80b9d5ddfd06ccd5f3a66d784fd6b20ace14128f531cf85c9d",
+  "References/cata/ptBR_027.lua": "d155e5771bd8ace0fbf5de6735ee516b71e9cd609cf5fd321293dd0e6bd7bf6a",
+  "References/cata/ptBR_028.lua": "454b5c1064925b18b520325406113a14bf4c59a23b21904c74b3ae39b9454dde",
+  "References/cata/ptBR_029.lua": "39874c3f1100d0ed3dbe07c4936a851fddf2e8de3f065738e575b0949341b40b",
+  "References/cata/ptBR_030.lua": "19851afd8be2674fd09669927a7c16ee7a20bef51391e73366acdfc5634d5ff8",
+  "References/cata/ptBR_031.lua": "d1bbd16dbf64d91c994d39d7a788b0769b12bd3404af07b17fa073409eea8fab",
+  "References/cata/ptBR_032.lua": "692d022c170a8b442d9fb43ebf5881f5a5bbac1f3ca4025e14448b32c732d564",
+  "References/cata/ptBR_033.lua": "51408ecb057e528b48b8e63ee1af93218451153bd10c99337f09906fd79e7b93",
+  "References/cata/ptBR_034.lua": "f63eaf4b618c87892c02d96e000594cfa371885248b6e35795cdab2bae3f8e25",
+  "References/cata/ptBR_035.lua": "5006f27f809d4ca0767be472646b704cbc90f6c06328f1562dd3e64204b7d6e6",
+  "References/cata/ptBR_036.lua": "82c521cd88b6a1b9c2637eb7f4939af4b25123d18b7e24827ce9a529029744aa",
+  "References/cata/ptBR_037.lua": "8648eb454e875f700374516ac8081ceda25c5bf814adf4dbe2b84433587f0212",
+  "References/cata/ptBR_038.lua": "15ba8b9a3ce324872407f0839aab91c25570c98f57d09513cff07d92962f057d",
+  "References/cata/ptBR_039.lua": "6e8749a44a5ddf497e7d1bdd715057a87ed84ac799a265ebb8b6e75bc2313573",
+  "References/cata/ptBR_040.lua": "eafa03ac389cf42574d25f1fc894a9b2fa2c60220025a5ecda0ed1ffbab5a7cf",
+  "References/cata/ptBR_041.lua": "9eca8b23da2f20622a1947b7e4db9f64934755bdd941414ac458a3b17a0f76a7",
+  "References/cata/ptBR_042.lua": "29081feb7a2a588c08a136e8a56f7d4dc0b80f9a8298df12da83737d8aee4a45",
+  "References/cata/ptBR_043.lua": "349da7f01e9c4654065d7f54c5011f7012c3e88cf359aa0d6f8e16d484c506cd",
+  "References/cata/ptBR_044.lua": "925337018bf21edb6628bf0065d715d45320975a0766eefb7acaf64af0addb74",
+  "References/cata/ptBR_045.lua": "4d715c0e43e4e836794fb05e42468a5b4c6cd26ce7ac4d5a32a9b84f708b5ad9",
+  "ReferenceMetadata.lua": "22a787eb43eb7f7f5778131643cbe0f13ced08c8f30b6438e94b80822ccbc5a6"
  }
 }
