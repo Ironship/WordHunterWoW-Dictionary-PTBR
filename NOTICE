@@ -46,6 +46,37 @@ Further modification by Ironship, 14 November 2026:
     same way for single words: 751 were added. Names of items, spells and NPCs
     were not taken.
 
+Additional modification by Ironship, 20 December 2026:
+
+  * The quest and entity corpus was rebuilt from current MultiLanguage
+    snapshots (Retail: rubenzantingh/MultiLanguage-pt@52fda61225db1b2344608ac656473837a1d1e064;
+    Classic Era: rubenzantingh/MultiLanguage@949eae38ce2764df383a40f272308fb5e2e6ffa8;
+    Burning Crusade Classic: rubenzantingh/MultiLanguage@fe999319f2c9c4c3cdd1bc60c8ae711c079b175f;
+    Mists of Pandaria Classic: rubenzantingh/MultiLanguage-pt@ae341efb9eff332d7a3a7e94ffac12d44f1773d0),
+    under the same author permission reported above. Item/spell/NPC
+    descriptions (additional_info/subname) were read this time as well as
+    quest title/description/objectives/progress/completion; fields identical
+    to their English counterpart were skipped. 23,795 single words the
+    dictionary did not hold were added; 1,759 corpus tokens were deliberately
+    not taken (source artifacts, English residue, and tokens rejected in the
+    manual audit). 82 previously shipped cache-only entries that do not occur
+    in the corpus were removed; 38 that do occur were written into the
+    curated source. As above, no quest sentence is shipped by the dictionary.
+  * Glosses for the additions came from, in order: official English names
+    aligned from the parallel English entity/quest data, Wiktionary
+    translations (via Kaikki/Wiktextract extractions of the Portuguese and
+    English editions; Wiktionary data is CC BY-SA 4.0 / GFDL, see
+    https://kaikki.org), the MUSE bilingual dictionaries (Facebook AI;
+    CC BY-NC 4.0 — single-word translation pairs only), and Argos Translate
+    pb→en models (MIT/CC0 library) for the remainder. The 1,500 most frequent
+    additions and the 474 suspicious identical-gloss legacy entries were
+    then read through in quest context by audit passes for this project.
+  * The shipped Lua was rebuilt from CuratedPTBR.jsonl, so the September
+    2026 audit wave (11,678 translations and most notes) now actually ships;
+    before this change the shipped file still held the pre-audit glosses for
+    those entries. 203 legacy curated rows that were never shipped
+    (English-to-English residue absent from the corpus) were removed.
+
 World of Warcraft content and materials are trademarks and copyrights of
 Blizzard Entertainment or its licensors. This addon is not affiliated with or
 endorsed by Blizzard Entertainment, and the GNU General Public License above
