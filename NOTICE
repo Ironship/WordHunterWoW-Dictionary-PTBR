@@ -77,6 +77,15 @@ Additional modification by Ironship, 20 December 2026:
     those entries. 203 legacy curated rows that were never shipped
     (English-to-English residue absent from the corpus) were removed.
 
+EntityData (Classic reference pack), added 20 December 2026: item, spell
+and NPC names with tooltip text/roles from rubenzantingh/MultiLanguage
+@c51dc2e5141f070f5b92de190521d79e8dccaeab (Database/{Items,Npcs,Spells}/{ptBR,enUS}.lua;
+the same pin and rules as Dictionary-DE's EntityData), under the author
+permission reported above. Developer/test records and long copied English
+prose fields are excluded per field (listed in EntityData/source-manifest.json);
+unevaluated numeric formulas are replaced with [valor de fonte] / [source value].
+Raw source archives are kept under EntityData/Source/ (not packaged).
+
 World of Warcraft content and materials are trademarks and copyrights of
 Blizzard Entertainment or its licensors. This addon is not affiliated with or
 endorsed by Blizzard Entertainment, and the GNU General Public License above

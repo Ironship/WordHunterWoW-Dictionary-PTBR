@@ -31,6 +31,8 @@ The [German pack](https://github.com/Ironship/WordHunterWoW-Dictionary-DE) is th
 
 The pack also bundles a quest library (see QuestData/README.md): native Classic Era Brazilian Portuguese quest text from pfQuest, plus MultiLanguage reference libraries for Retail, Classic, TBC, Wrath, Cataclysm and MoP Classic that you can select in the quest browser. They never replace the text your client actually shows.
 
+O pacote também traz referências clássicas de entidades (veja EntityData/source-manifest.json): nomes de itens, feitiços e NPCs com seus textos de dica e funções em português e inglês, do mesmo snapshot fixado do MultiLanguage Classic do pacote alemão. São referências estáticas de estudo e nunca substituem os nomes que o seu cliente mostra.
+
 ## Other languages
 
 There are packs for [French](https://github.com/Ironship/WordHunterWoW-Dictionary-FR), [Spanish](https://github.com/Ironship/WordHunterWoW-Dictionary-ES) and [Italian](https://github.com/Ironship/WordHunterWoW-Dictionary-IT) too.
